@@ -12867,7 +12867,7 @@ const tsumData = [
   ],
   "skill_cost" : [1,1,2,4,7,14],
   "startdate" : [1796112000],
-  "returndate" : []
+  "returndate" : ["permanent"]
     },
 {
   "id":690 ,
