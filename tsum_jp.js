@@ -13847,7 +13847,7 @@ const tsumDataJP = [
       "^1065w^変化数:3 ^1066w^時間:14秒",
     ],
     "skill_label": "win_tsumskill_alicepr.png",
-  "skill_cost" : []
+  "skill_cost" : [1,1,2,4,8,20]
   },
   {
     "id": 775,
@@ -13864,7 +13864,7 @@ const tsumDataJP = [
       "必要ツム数:20 回数:6",
     ],
     "skill_label": "win_tsumskill_ladycm.png",
-  "skill_cost" : []
+  "skill_cost" : [1,1,2,4,7,14]
   },
   {
     "id": 776,
