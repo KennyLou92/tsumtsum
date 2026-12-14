@@ -13900,6 +13900,6 @@ const tsumDataJP = [
       "効果：3L",
     ],
     "skill_label": "",
-  "skill_cost" : []
+  "skill_cost" : [1,1,2,4,8,20]
   },
 ];
