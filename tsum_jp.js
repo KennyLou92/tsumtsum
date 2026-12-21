@@ -13881,7 +13881,7 @@ const tsumDataJP = [
       "時間:10秒 必要ツム数:18",
     ],
     "skill_label": "win_tsumskill_drdoom.png",
-  "skill_cost" : []
+  "skill_cost" : [1,1,2,4,8,20]
   },
   {
     "id": 777,
