@@ -13925,6 +13925,8 @@ const tsumDataJP = [
     "image": "block_mickey13thplus_l.png",
     "series": "ミッキー＆フレンズ",
     "tsumtype": ["黒色のツム" , "緑色のツム" , "男の子のツム"],
+    "plus_pin" : "wappen_mickey13thplus_1_on_jp.png",
+    "plus_pin_label" : "wappen_mickey13thplus_1_txt_jp.png",
     "skill_desc": [
       "範囲:SS 必要ツム数:22",
       "範囲:S 必要ツム数:21",
@@ -13993,6 +13995,8 @@ const tsumDataJP = [
     "image": "block_minnieplus_l.png",
     "series": "ミッキー＆フレンズ",
     "tsumtype": ["黒色のツム" , "女の子のツム"],
+    "plus_pin" : "wappen_minnieplus_1_on_jp.png",
+    "plus_pin_label" : "wappen_minnieplus_1_txt_jp.png",
     "skill_desc": [
       "必要ツム数:22 変化数:8",
       "必要ツム数:21 変化数:9",
