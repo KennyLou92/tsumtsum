@@ -13899,7 +13899,109 @@ const tsumDataJP = [
       "効果：LL",
       "効果：3L",
     ],
-    "skill_label": "",
+    "skill_label": "win_tsumskill_aladdinplus.png",
   "skill_cost" : [1,1,2,4,8,20]
+  },
+{
+    "id": 778,
+    "name": "運転士スティッチ",
+    "image": "block_stitch13th_l.png",
+    "series": "リロ＆スティッチ",
+    "tsumtype": ["青色のツム" , "緑色のツム" , "水色のツム" , "男の子のツム"],
+    "skill_desc": [
+      "必要ツム数:28 効果:SS",
+      "必要ツム数:27 効果:S",
+      "必要ツム数:26 効果:M",
+      "必要ツム数:25 効果:L",
+      "必要ツム数:24 効果:LL",
+      "必要ツム数:23 効果:3L"
+    ],
+    "skill_label": "win_tsumskill_stitch13th.png",
+  "skill_cost" : [1,1,2,4,8,20]
+  },
+  {
+    "id": 779,
+    "name": "車掌ミッキー＋",
+    "image": "block_mickey13thplus_l.png",
+    "series": "ミッキー＆フレンズ",
+    "tsumtype": ["黒色のツム" , "緑色のツム" , "男の子のツム"],
+    "skill_desc": [
+      "範囲:SS 必要ツム数:22",
+      "範囲:S 必要ツム数:21",
+      "範囲:M 必要ツム数:20",
+      "範囲:L 必要ツム数:19",
+      "範囲:LL 必要ツム数:18",
+      "範囲:3L 必要ツム数:17"
+    ],
+    "skill_label": "win_tsumskill_mickey13thplus.png",
+  "skill_cost" : []
+  },
+  {
+    "id": 780,
+    "name": "だるまベイマックス",
+    "image": "block_baymaxd_l.png",
+    "series": "ベイマックス",
+    "tsumtype": ["白色のツム" , "赤色のツム" , "男の子のツム"],
+    "skill_desc": [
+      "必要ツム数:19 時間:5秒",
+      "必要ツム数:18 時間:6.5秒",
+      "必要ツム数:17 時間:8秒",
+      "必要ツム数:16 時間:9.5秒",
+      "必要ツム数:15 時間:11秒",
+      "必要ツム数:14 時間:12.5秒"
+    ],
+    "skill_label": "win_tsumskill_baymaxd.png",
+  "skill_cost" : []
+  },
+  {
+    "id": 781,
+    "name": "女王アナ",
+    "image": "block_annaq_l.png",
+    "series": "アナと雪の女王",
+    "tsumtype": ["茶色のツム" , "プリンセスのツム" , "女の子のツム"],
+    "skill_desc": [
+      "時間：5.5秒",
+      "時間：6.8秒",
+      "時間：8.1秒",
+      "時間：9.4秒",
+      "時間：10.7秒",
+      "時間：12秒"
+    ],
+    "skill_label": "win_tsumskill_annaq.png",
+  "skill_cost" : []
+  },
+  {
+    "id": 782,
+    "name": "ウィンターアリエル",
+    "image": "block_arielw_l.png",
+    "series": "リトル・マーメイド",
+    "tsumtype": ["青色のツム" , "赤色のツム" , "水色のツム" , "プリンセスのツム" , "女の子のツム"],
+    "skill_desc": [
+      "消去数：22",
+      "消去数：25",
+      "消去数：28",
+      "消去数：31",
+      "消去数：34",
+      "消去数：37"
+    ],
+    "skill_label": "win_tsumskill_arielw.png",
+  "skill_cost" : []
+  },
+  {
+    "id": 783,
+    "name": "ミニー＋",
+    "image": "block_minnieplus_l.png",
+    "series": "ミッキー＆フレンズ",
+    "tsumtype": ["黒色のツム" , "女の子のツム"],
+    "skill_desc": [
+      "必要ツム数:22 変化数:8",
+      "必要ツム数:21 変化数:9",
+      "必要ツム数:20 変化数:10",
+      "必要ツム数:19 変化数:11",
+      "必要ツム数:18 変化数:12",
+      "必要ツム数:17 変化数:13"
+    ],
+    "skill_label": "win_tsumskill_minnieplus.png",
+  "skill_cost" : []
   },
 ];
