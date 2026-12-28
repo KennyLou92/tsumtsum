@@ -13007,6 +13007,8 @@ const tsumData = [
     "範圍：XL 所需Tsum數：22",
     "範圍：XXL 所需Tsum數：21",
   ],
+  "plus_pin" : "wappen_rayaplus_1_on_jp.png",
+  "plus_pin_label" : "wappen_rayaplus_1_txt.png",
   "skill_cost" : [1,1,2,4,8,20],
   "startdate" : [1798790400],
   "returndate" : []

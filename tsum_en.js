@@ -7169,7 +7169,9 @@ const tsumDataEN = [
       "Skill Range: XL",
       "Skill Range: XXL"
     ],
-    "skill_label": "win_tsumskill_raya.png",
+  "skill_label": "win_tsumskill_raya.png",
+  "plus_pin" : "wappen_rayaplus_1_on_jp.png",
+  "plus_pin_label" : "wappen_rayaplus_1_txt_en.png",
   "skill_cost" : [1,1,2,4,8,20],
   "startdate" : [1648742400],
   "returndate" : ["permanent"]
