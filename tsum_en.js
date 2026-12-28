@@ -12313,6 +12313,8 @@ const tsumDataEN = [
     "Range: XL Needed: 22 Tsums ",
     "Range: XXL Needed: 21 Tsums ",
   ],
+  "plus_pin" : "wappen_rayaplus_1_on_jp.png",
+  "plus_pin_label" : "wappen_rayaplus_1_txt_en.png",
   "skill_cost" : [1,1,2,4,8,20],
   "startdate" : [1798790400],
   "returndate" : []
