@@ -12178,7 +12178,7 @@ const tsumDataEN = [
   ],
   "skill_cost" : [1,1,2,4,7,14],
   "startdate" : [1796112000],
-  "returndate" : []
+  "returndate" : ["permanent"]
     },
 {
   "id":690 ,
@@ -12237,6 +12237,101 @@ const tsumDataEN = [
   ],
   "skill_cost" : [1,1,2,3],
   "startdate" : [1796112000],
+  "returndate" : []
+    },
+{
+  "id": 693,
+  "name": "Dug",
+  "image": "block_dug_l.png",
+  "series": "Up",
+  "tsumtype": ["Brown Tsum", "Boy Tsum", "Dog Tsum"],
+  "skill_label": "win_tsumskill_dug.png",
+  "skill_desc": [
+    "Skill Range: XS",
+    "Skill Range: S",
+    "Skill Range: M",
+    "Skill Range: L",
+    "Skill Range: XL",
+    "Skill Range: XXL"
+  ],
+  "skill_cost" : [1,1,2,4,8,16],
+  "startdate" : [1798790400],
+  "returndate" : []
+    },
+{
+  "id": 694,
+  "name": "Laundry Hero Stitch(Change)",
+  "image": "block_stitchtrans_l.png",
+  "series": "Lilo & Stitch",
+  "tsumtype": ["Blue Tsum", "Light Blue Tsum", "Boy Tsum"],
+  "skill_label": "win_tsumskill_stitchtrans.png",
+  "skill_desc": [
+    "Range: XS Needed: 19 Tsums ",
+    "Range: S Needed: 18 Tsums ",
+    "Range: M Needed: 17 Tsums ",
+    "Range: L Needed: 16 Tsums ",
+    "Range: XL Needed: 15 Tsums ",
+    "Range: XXL Needed: 14 Tsums ",
+  ],
+  "skill_cost" : [1,1,2,4,8,16],
+  "startdate" : [1798790400],
+  "returndate" : []
+    },
+{
+  "id": 695,
+  "name": "Master Shape-Shifter Maui",
+  "image": "block_maui2_l.png",
+  "series": "Moana",
+  "tsumtype": ["Black Tsum", "Brown Tsum", "Boy Tsum"],
+  "skill_label": "win_tsumskill_maui2.png",
+  "skill_desc": [
+    "Skill Range: XS",
+    "Skill Range: S",
+    "Skill Range: M",
+    "Skill Range: L",
+    "Skill Range: XL",
+    "Skill Range: XXL",
+  ],
+  "skill_cost" : [1,1,2,4,8,20],
+  "startdate" : [1798790400],
+  "returndate" : []
+    },
+{
+  "id": 696,
+  "name": "Raya+",
+  "image": "block_rayaplus_l.png",
+  "series": "Raya and the Last Dragon",
+  "tsumtype": ["Black Tsum", "Brown Tsum", "Princess Tsum", "Girl Tsum"],
+  "skill_label": "win_tsumskill_rayaplus.png",
+  "skill_desc": [
+    "Range: XS Needed: 26 Tsums ",
+    "Range: S Needed: 25 Tsums ",
+    "Range: M Needed: 24 Tsums ",
+    "Range: L Needed: 23 Tsums ",
+    "Range: XL Needed: 22 Tsums ",
+    "Range: XXL Needed: 21 Tsums ",
+  ],
+  "skill_cost" : [1,1,2,4,8,20],
+  "startdate" : [1798790400],
+  "returndate" : []
+    },
+{
+  "id": 697,
+  "name": "Jim Hawkins",
+  "image": "block_jimhawkins_l.png",
+  "series": "Treasure Planet",
+  "tsumtype": ["Brown Tsum", "Boy Tsum"],
+  "skill_label": "win_tsumskill_jimhawkins.png",
+  "skill_desc": [
+    "Skill Range: XS",
+    "Skill Range: S",
+    "Skill Range: M",
+    "Skill Range: L",
+    "Skill Range: XL",
+    "Skill Range: XXL",
+  ],
+  "skill_cost" : [1,1,2,4,8,16],
+  "startdate" : [1798790400],
   "returndate" : []
     },
 ];
