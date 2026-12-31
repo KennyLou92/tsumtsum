@@ -13936,7 +13936,7 @@ const tsumDataJP = [
       "範囲:3L 必要ツム数:17"
     ],
     "skill_label": "win_tsumskill_mickey13thplus.png",
-  "skill_cost" : []
+  "skill_cost" : [1,1,1,2,2]
   },
   {
     "id": 780,
