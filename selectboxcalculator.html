@@ -269,6 +269,7 @@ body {
   </div>
 
   <script src="tsum.js"></script>
+  <script src="tsum_jp.js"></script>
   <script src="selectbox.js"></script>
   <script src="images.js"></script>
   <script>
@@ -283,6 +284,15 @@ body {
 
     const tsumMap = {};
     tsumData.forEach(tsum => tsumMap[tsum.id] = tsum);
+
+    // region: "jp" 的池子用 tsum_jp.js，其他一律用 tsum.js
+    const tsumMapJp = {};
+    if (typeof tsumDataJP !== "undefined") tsumDataJP.forEach(tsum => tsumMapJp[tsum.id] = tsum);
+
+    const isJp = box => String(box.region || "").toLowerCase() === "jp";
+    const getTsumMap = box => isJp(box) ? tsumMapJp : tsumMap;
+    // 日版進度分開儲存，避免相同 id 互相覆蓋
+    const saveKey = (box, tsumId) => isJp(box) ? `jp:${tsumId}` : tsumId;
 
     const GOLD_PER_COST = 30000;
     const MEDAL_PER_COST = 10000;
@@ -347,8 +357,9 @@ body {
       return { level, percent, isMax };
     }
 
-    function createTsumBox(tsumId) {
-      const tsum = tsumMap[tsumId];
+    function createTsumBox(tsumId, box) {
+      const tsum = getTsumMap(box)[tsumId];
+      const key = saveKey(box, tsumId);
       if (!tsum?.skill_cost) return null;
 
       const container = document.createElement("div");
@@ -491,7 +502,7 @@ body {
       container.appendChild(coinLine);
 
       // --- 核心更新邏輯 ---
-      let currentBoxes = savedBoxes[tsumId] || 0;
+      let currentBoxes = savedBoxes[key] || 0;
 
       const getCost = () => (maxBoxes - currentBoxes) * unitCost();
 
@@ -518,7 +529,7 @@ body {
         valueSpan.textContent = cost.toLocaleString();
 
         if (persist) {
-          savedBoxes[tsumId] = currentBoxes;
+          savedBoxes[key] = currentBoxes;
           saveBoxesToStorage();
           updateTotal();
         }
@@ -616,12 +627,12 @@ body {
           
           // 遍歷當前池子裡的所有 Tsum
           currentBox.box_tsum.forEach(tsumId => {
-            const tsum = tsumMap[tsumId];
+            const tsum = getTsumMap(currentBox)[tsumId];
             if (tsum && tsum.skill_cost) {
               // 計算該 Tsum 滿等需要的總箱數
               const maxBoxes = tsum.skill_cost.reduce((a, b) => a + b, 0);
               // 將儲存的資料設為最大值
-              savedBoxes[tsumId] = maxBoxes;
+              savedBoxes[saveKey(currentBox, tsumId)] = maxBoxes;
             }
           });
           
@@ -679,10 +690,14 @@ body {
       if (dropdownSelectedEl) dropdownSelectedEl.src = box.box_label || "";
       
       box.box_tsum.forEach(tsumId => {
-        const el = createTsumBox(tsumId);
+        const el = createTsumBox(tsumId, box);
         if (el) tsumArea.appendChild(el);
       });
       updateTotal();
+
+      if (isJp(box) && typeof tsumDataJP === "undefined") {
+        tsumArea.textContent = "讀不到日版資料：請確認 tsum_jp.js 存在，且變數名稱是 tsumDataJP";
+      }
       
       const toggleCountdown = (element, start, end, label) => {
         if (start && end) {
